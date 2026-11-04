@@ -575,12 +575,12 @@
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-1"><span style="color:Orange">Problem 1</span></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-2"><span style="color:Orange">Problem 2</span></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-3"><span style="color:Orange">Problem 3</span></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#mandatory-author-s-statement"><span style="color:Orange">Mandatory Author’s Statement</span></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#appendix"><span style="color:Orange">Appendix</span></a><ul class="nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#additional-information"><span style="color:LightGreen">Additional Information</span></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#resources"><span style="color:LightGreen">Resources</span></a></li>
 </ul>
 </li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#mandatory-author-s-statement"><span style="color:Orange">Mandatory Author’s Statement</span></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#acknowledgments"><span style="color:Orange">Acknowledgments</span></a></li>
 </ul>
             </nav>
@@ -617,12 +617,12 @@
 </div>
 <section id="projectile-data-used-in-this-homework">
 <h2><span style="color:LightGreen">Projectile data used in this homework</span><a class="headerlink" href="#projectile-data-used-in-this-homework" title="Link to this heading">#</a></h2>
-<p>Simulations of the motion of several trapezoid shaped projectiles after having been catapulted from the ground were performed using <a class="reference external" href="https://github.com/GDS-Education-Community-of-Practice/DSECOP/blob/main/Time_Series_Analysis_and_Forecasting/01_Simulating_Projectile_Motion_with_Drag.ipynb">notebook</a> from the APS Group on Data Science. This is an imagined scenario but takes the simple Newtonian motion of an idealized projectile and considers a more realistic scenario of varied drag.</p>
+<p>Simulations of the motion of several trapezoid shaped projectiles after having been catapulted from the ground were performed using <a class="reference external" href="https://github.com/GDS-Education-Community-of-Practice/DSECOP/blob/main/Time_Series_Analysis_and_Forecasting">this repo</a> from the APS Group on Data Science. This is an imagined scenario but takes the simple Newtonian motion of an idealized projectile and considers a more realistic scenario of varied drag.</p>
 <p>This data includes a varied drag coefficient and projectile area for four sides of the object.</p>
 <p>A large number of these runs was simulated and saved in the file <code class="docutils literal notranslate"><span class="pre">launches.csv</span></code>. We begin by loading this file of simulated launches.</p>
-<p>In <a class="reference external" href="https://github.com/GDS-Education-Community-of-Practice/DSECOP/blob/main/Time_Series_Analysis_and_Forecasting/02_Time_Series_Analysis_and_Forecasting.ipynb">notebook</a>, some classical time series analysis techniques to better understand that data and then demonstrated linear techniques for “forecasting” or predicting the future state of the projectile, given some initial portion of the data.</p>
+<p>Some classical time series analysis techniques to better understand that data and then demonstrated linear techniques for “forecasting” or predicting the future state of the projectile, given some initial portion of the data, is provided in the APS GDS repository.</p>
 <p>In this notebook, we will explore the use of <span style="color:Violet">neural networks</span>, which as you know are nonlinear models, to forecast future states of the projectile, given the previous locations and other information. For example, if we know how the projectile travelled from time <span class="math notranslate nohighlight">\(t=0\)</span> to time <span class="math notranslate nohighlight">\(t=10\)</span>, where will it be at time <span class="math notranslate nohighlight">\(t=11\)</span>?</p>
-<p>Although you can calculate this with Newton’s second law, the previously referenced <a class="reference external" href="https://github.com/GDS-Education-Community-of-Practice/DSECOP/blob/main/Time_Series_Analysis_and_Forecasting/02_Time_Series_Analysis_and_Forecasting.ipynb">notebook</a> demonstrated that this calculation can be more tricky if you do not know the exact drag coefficient on the projectile.</p>
+<p>Although you can calculate this with Newton’s second law, this calculation can be more tricky if you do not know the exact drag coefficient on the projectile.</p>
 <p>We begin by loading the file of simulated launches, which will be our data for tuning and testing the neural network parameters.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
@@ -1001,6 +1001,10 @@ Also, use <code class="docutils literal notranslate"><span class="pre">np.any(np
 </div>
 <p>The prediction with your RNN should be spot on!</p>
 </section>
+<section id="mandatory-author-s-statement">
+<h2><span style="color:Orange">Mandatory Author’s Statement</span><a class="headerlink" href="#mandatory-author-s-statement" title="Link to this heading">#</a></h2>
+<p>Describe in the cell below what tools you used, what they were used for, what you kept or rejected, and how you verified accuracy — plus a sentence or two of reflection on what the Al got right and wrong, if applicable. “I did not use Al on this assignment” is a complete and acceptable Author’s Statement and you will not be penalized for not using AI. See also the course policy on AI Usage which you are required to follow.</p>
+</section>
 <section id="appendix">
 <h2><span style="color:Orange">Appendix</span><a class="headerlink" href="#appendix" title="Link to this heading">#</a></h2>
 <section id="additional-information">
@@ -1019,10 +1023,6 @@ More complicated but improved alternatives that could be used as replacements fo
 <li><p><a class="reference external" href="https://neptune.ai/blog/time-series-prediction-vs-machine-learning">https://neptune.ai/blog/time-series-prediction-vs-machine-learning</a></p></li>
 </ul>
 </section>
-</section>
-<section id="mandatory-author-s-statement">
-<h2><span style="color:Orange">Mandatory Author’s Statement</span><a class="headerlink" href="#mandatory-author-s-statement" title="Link to this heading">#</a></h2>
-<p>Describe in the cell below what tools you used, what they were used for, what you kept or rejected, and how you verified accuracy — plus a sentence or two of reflection on what the Al got right and wrong, if applicable. “I did not use Al on this assignment” is a complete and acceptable Author’s Statement and you will not be penalized for not using AI. See also the course policy on AI Usage which you are required to follow.</p>
 </section>
 <section id="acknowledgments">
 <h2><span style="color:Orange">Acknowledgments</span><a class="headerlink" href="#acknowledgments" title="Link to this heading">#</a></h2>
@@ -1108,12 +1108,12 @@ More complicated but improved alternatives that could be used as replacements fo
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-1"><span style="color:Orange">Problem 1</span></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-2"><span style="color:Orange">Problem 2</span></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#problem-3"><span style="color:Orange">Problem 3</span></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#mandatory-author-s-statement"><span style="color:Orange">Mandatory Author’s Statement</span></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#appendix"><span style="color:Orange">Appendix</span></a><ul class="nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#additional-information"><span style="color:LightGreen">Additional Information</span></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#resources"><span style="color:LightGreen">Resources</span></a></li>
 </ul>
 </li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#mandatory-author-s-statement"><span style="color:Orange">Mandatory Author’s Statement</span></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#acknowledgments"><span style="color:Orange">Acknowledgments</span></a></li>
 </ul>
   </nav></div>
