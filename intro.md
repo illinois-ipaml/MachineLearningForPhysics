@@ -26,7 +26,7 @@ __Note__: *This schedule will evolve throughout the semseter*
 | Oct 26  | {doc}`_sources/Week_10`     | [HW 09](_sources/homework/Homework_09) |                            |
 | Nov 02  | {doc}`_sources/Week_11`     | [HW 10](_sources/homework/Homework_10) |                            |
 | Nov 09  | {doc}`_sources/Week_12`     | NO HW                                  |                            |
-| Nov 16  | {doc}`_sources/Week_13`     | HW 11                                  | {doc}`_sources/Project_02` |
+| Nov 16  | {doc}`_sources/Week_13`     | [HW 11](_sources/homework/Homework_11) | {doc}`_sources/Project_02` |
 | Nov 23  | __FALL BREAK - NO CLASSES__ |                                        |                            |
 | Nov 30  | {doc}`_sources/Week_14`     | NO HW                                  |                            |
 | Dec 07  | {doc}`_sources/Week_15`     | NO HW                                  |                            |
